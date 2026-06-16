@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="83dc4b829e9644bb9190c9cff47230d2" Name="Diagram1">
+        <EntityTypeShape EntityType="DemFormsModel.Categories" Width="1.5" PointX="0.75" PointY="2.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemFormsModel.Makers" Width="1.5" PointX="0.75" PointY="5.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemFormsModel.Name_products" Width="1.5" PointX="0.75" PointY="7.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemFormsModel.Order_Parts" Width="1.5" PointX="5.25" PointY="2" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemFormsModel.Orders" Width="1.5" PointX="3" PointY="13.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemFormsModel.Pickup_points" Width="1.5" PointX="0.75" PointY="12.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemFormsModel.Products" Width="1.5" PointX="3" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemFormsModel.Providers" Width="1.5" PointX="0.75" PointY="10.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemFormsModel.Roles" Width="1.5" PointX="1.5" PointY="18.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemFormsModel.Users" Width="1.5" PointX="0.75" PointY="15.125" IsExpanded="true" />
+        <AssociationConnector Association="DemFormsModel.FK_Products_Categories" ManuallyRouted="false" />
+        <AssociationConnector Association="DemFormsModel.FK_Products_Makers" ManuallyRouted="false" />
+        <AssociationConnector Association="DemFormsModel.FK_Products_Name_products" ManuallyRouted="false" />
+        <AssociationConnector Association="DemFormsModel.FK_Order_Parts_Orders" ManuallyRouted="false" />
+        <AssociationConnector Association="DemFormsModel.FK_Order_Parts_Products" ManuallyRouted="false" />
+        <AssociationConnector Association="DemFormsModel.FK_Orders_Pickup_points" ManuallyRouted="false" />
+        <AssociationConnector Association="DemFormsModel.FK_Orders_Users" ManuallyRouted="false" />
+        <AssociationConnector Association="DemFormsModel.FK_Products_Providers" ManuallyRouted="false" />
+        <AssociationConnector Association="DemFormsModel.FK_Users_Roles" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
